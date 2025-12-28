@@ -1,5 +1,5 @@
 VantixEngine Wiki sayfasına hoş geldiniz. 
-VantixEngine tarayıcıda çalışan bir mini oyun motorudur 2d oyunlar için mükemmeldir 3d destekler çoklu dil desteğine sahiptir her cihazda çalışır Vaat ettiklerini yerine en iyi şekilde getirenlerden biridir hata ayıklama paneli ile neyi yanlış yaptığınızı anlayabilir ve anında düzeltebilirsiniz bir projenizi kaydederek nerde kaldıysanız o yerden devam edebilirsiniz. 
+VantixEngine tarayıcıda çalışan bir mini oyun motorudur 2d oyunlar için mükemmeldir 3d destekler. çoklu dil desteğine sahiptir her cihazda çalışır. söylediklerini yerine en iyi şekilde getirenlerden biridir hata ayıklama paneli ile neyi yanlış yaptığınızı anlayabilir ve anında düzeltebilirsiniz bir projenizi kaydederek nerde kaldıysanız o yerden devam edebilirsiniz. 
 
 resmi site= https://pedropedro279.github.io/VantixEngine/
 
